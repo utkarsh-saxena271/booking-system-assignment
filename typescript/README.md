@@ -24,7 +24,7 @@ No database or external API is used.
 ## 📂 Project Structure
 
 ```text
-.
-├── types.ts   # Enums, interfaces, and types
-├── data.ts    # In-memory data
-└── index.ts   # Business logic
+./src
+  ├── types.ts   # Enums, interfaces, and types
+  ├── data.ts    # In-memory data
+  └── index.ts   # Business logic
